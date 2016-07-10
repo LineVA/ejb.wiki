@@ -1,6 +1,6 @@
 Welcome to the ejb wiki!
 
-Projet réalisé dans un cadre scolaire au cours de l'année 2015-2016. Le but était de mettre en place un système de persistance de données à l'aide de JPA et d'utiliser des EJB 3.0.
+Projet réalisé dans un cadre scolaire au cours de l'année 2015-2016. Le but était de mettre en place un système de persistance de données à l'aide de JPA et d'utiliser des EJB 3.0. La librairie Lombok est utilisée pour l'écriture des Getters et des Setters.
 
 Il s'agit du site internet d'un commerce électronique de DVD. 
 
